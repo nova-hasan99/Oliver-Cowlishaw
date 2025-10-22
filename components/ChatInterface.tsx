@@ -22,7 +22,7 @@ import {
   Bot,
   Building2,
   ChartNoAxesCombined,
-  Brain,
+  Cpu,
 } from 'lucide-react';
 
 
@@ -301,7 +301,7 @@ export function ChatInterface() {
 
                 <div className="text-center p-4">
                   <div className="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-3">
-                    <Brain className="w-6 h-6 text-green-600" />
+                    <Cpu className="w-6 h-6 text-green-600" />
                   </div>
                   <h3 className="font-semibold text-gray-800 mb-1">
                     AI Storyteller
@@ -361,7 +361,7 @@ export function ChatInterface() {
 
                   <div className="text-center p-3">
                     <div className="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center mx-auto mb-2">
-                      <Brain className="w-5 h-5 text-green-600" />
+                      <Cpu className="w-5 h-5 text-green-600" />
                     </div>
                     <h4 className="font-semibold text-gray-800 mb-1 text-sm">
                       AI Storyteller
